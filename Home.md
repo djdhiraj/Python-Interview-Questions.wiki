@@ -2,3 +2,7 @@ Welcome to the Python-Interview-Questions wiki!
 https://simpleisbetterthancomplex.com/tutorial/2016/07/22/how-to-extend-django-user-model.html
 
 https://kite.com/python/docs/django.contrib.auth.models.PermissionsMixin
+
+send email throgh django
+
+https://librenepal.com/article/send-html-emails-with-django/
