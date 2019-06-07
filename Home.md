@@ -8,3 +8,6 @@ send email throgh django
 https://librenepal.com/article/send-html-emails-with-django/
 
 "(1146, \"Table 'newrastey.retail_user_otp' doesn't exist\")",
+
+
+Unicode-objects must be encoded before hashing
