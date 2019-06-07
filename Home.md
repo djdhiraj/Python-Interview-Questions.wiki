@@ -6,3 +6,5 @@ https://kite.com/python/docs/django.contrib.auth.models.PermissionsMixin
 send email throgh django
 
 https://librenepal.com/article/send-html-emails-with-django/
+
+"(1146, \"Table 'newrastey.retail_user_otp' doesn't exist\")",
