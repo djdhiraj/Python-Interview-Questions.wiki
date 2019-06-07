@@ -11,3 +11,7 @@ https://librenepal.com/article/send-html-emails-with-django/
 
 
 Unicode-objects must be encoded before hashing
+
+"MultiValueDictKeyError"
+
+get() missing 1 required positional argument: 'booking_type'
