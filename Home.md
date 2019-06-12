@@ -19,3 +19,5 @@ get() missing 1 required positional argument: 'booking_type'
 integrityerror
 
 1054, \"Unknown column 'created_date' in 'field list'\"
+
+MultiValueDictKeyError
